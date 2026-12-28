@@ -1,0 +1,8 @@
+@echo off
+rem Pure ASCII only. Replace paths with your own.
+rem VERRE_HOME keeps all GUI data out of your home directory.
+set "VERRE_HOME=D:\apps\verre-home"
+rem Only set the WebView2 flag if your host needs it; scoping it to this
+rem launcher avoids weakening WebView2 isolation for every other app.
+set "WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS=--no-sandbox"
+start "" "D:\apps\verre\verre-desktop.exe"

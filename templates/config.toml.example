@@ -1,0 +1,18 @@
+# Copy to $CODEX_HOME/config.toml (default: ~/.codex/config.toml)
+# Replace every placeholder. Never commit the filled-in file.
+
+model_provider = "custom"
+model = "<model_id>"
+model_reasoning_effort = "high"
+# Optional: GUI model catalog JSON if your client needs to enumerate choices
+# model_catalog_json = "/absolute/path/to/model-catalog.json"
+
+[model_providers.custom]
+name = "custom"
+wire_api = "responses"          # use "chat" only if your gateway requires it
+requires_openai_auth = false
+base_url = "<base_url>"         # HTTPS origin, e.g. https://<your-host>/
+experimental_bearer_token = "<api_key>"
+
+[windows]
+sandbox = "unelevated"          # set back to "elevated" if your environment needs it
