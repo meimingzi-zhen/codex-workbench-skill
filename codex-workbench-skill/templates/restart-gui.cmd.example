@@ -1,0 +1,7 @@
+@echo off
+rem Pure ASCII only. Use when the GUI caches an app-server startup error.
+taskkill /IM verre-desktop.exe /F >nul 2>&1
+timeout /t 2 /nobreak >nul
+set "VERRE_HOME=D:\apps\verre-home"
+set "WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS=--no-sandbox"
+start "" "D:\apps\verre\verre-desktop.exe"
